@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>UI TECH | iGlassOS</title>
 
 <style>
@@ -16,12 +17,14 @@
 body {
     min-height: 100vh;
     display: flex;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     padding: 20px;
     font-family: Arial, sans-serif;
     color: white;
-    background: radial-gradient(circle at top, #343c55, #08090e 70%);
+    background:
+        radial-gradient(circle at top, #343c55, transparent 55%),
+        linear-gradient(145deg, #08090e, #151a29);
 }
 
 .card {
@@ -41,13 +44,16 @@ body {
     width: 90px;
     height: 90px;
     margin: 0 auto 22px;
-    display: grid;
-    place-items: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 27px;
     background: linear-gradient(145deg, #414b65, #111522);
     border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
     font-size: 34px;
     font-weight: bold;
+    letter-spacing: -2px;
 }
 
 h1 {
@@ -83,10 +89,11 @@ h1 {
     text-decoration: none;
     font-size: 15px;
     font-weight: bold;
+    transition: 0.2s;
 }
 
 .download:active {
-    transform: scale(0.97);
+    transform: scale(0.96);
 }
 
 .note {
@@ -99,7 +106,6 @@ footer {
     margin-top: 32px;
     color: #777f91;
     font-size: 12px;
-    line-height: 1.8;
 }
 </style>
 </head>
@@ -117,17 +123,24 @@ footer {
         Download the latest release from UI TECH.
     </p>
 
-    <div class="version">VERSION 1.6.0 PATCHED</div>
+    <div class="version">
+        VERSION 1.6.0 PATCHED
+    </div>
 
     <a class="download"
-       href="https://github.com/kjbuilder1/UI-tech/releases/tag/v1.6.0">
-       ↓ DOWNLOAD iGLASSOS APK
+       href="https://github.com/kjbuilder1/UI-tech/releases/download/v1.6.0/iGlassOS.v1.6.0.Patched.apk"
+       target="_blank"
+       rel="noopener">
+       ↓ &nbsp; DOWNLOAD APK
     </a>
 
-    <p class="note">Android APK · 45 MB</p>
+    <p class="note">
+        Android APK · 45 MB
+    </p>
 
     <footer>
-        © 2026 UI TECH<br>
+        © 2026 UI TECH
+        <br><br>
         Made for Android
     </footer>
 
