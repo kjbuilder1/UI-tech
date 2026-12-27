@@ -4,83 +4,107 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>UI TECH | iGlassOS</title>
 
 <style>
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-    margin: 0;
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: radial-gradient(circle at top, #252b3d, #08090e 65%);
-    color: white;
-    font-family: Arial, sans-serif;
     padding: 20px;
+    font-family: Arial, sans-serif;
+    color: white;
+    background:
+        radial-gradient(circle at top, #343c55, transparent 55%),
+        linear-gradient(145deg, #08090e, #151a29);
 }
 
 .card {
     width: 100%;
-    max-width: 390px;
+    max-width: 400px;
     padding: 35px 25px;
     text-align: center;
-    border: 1px solid rgba(255,255,255,.15);
-    border-radius: 28px;
-    background: rgba(255,255,255,.07);
-    backdrop-filter: blur(20px);
-    box-shadow: 0 20px 60px rgba(0,0,0,.4);
+    border-radius: 30px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.16);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
 }
 
 .logo {
-    width: 85px;
-    height: 85px;
-    margin: auto;
-    display: grid;
-    place-items: center;
-    border-radius: 25px;
-    background: linear-gradient(145deg, #303747, #10131b);
-    border: 1px solid rgba(255,255,255,.2);
-    font-size: 35px;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 27px;
+    background: linear-gradient(145deg, #414b65, #111522);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    font-size: 34px;
     font-weight: bold;
+    letter-spacing: -2px;
 }
 
 h1 {
-    margin-bottom: 8px;
+    font-size: 30px;
+    margin-bottom: 12px;
 }
 
-p {
-    color: #b9bdc9;
-    line-height: 1.6;
+.description {
+    color: #b9c0d0;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 22px;
 }
 
 .version {
-    color: #a5b4fc;
-    font-size: 13px;
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 30px;
+    background: rgba(130,150,255,0.12);
+    border: 1px solid rgba(130,150,255,0.25);
+    color: #b5c2ff;
+    font-size: 12px;
     margin-bottom: 25px;
 }
 
 .download {
     display: block;
-    padding: 16px;
-    border-radius: 16px;
+    width: 100%;
+    padding: 17px;
+    border-radius: 17px;
     background: white;
-    color: #08090e;
+    color: #10121a;
     text-decoration: none;
+    font-size: 15px;
     font-weight: bold;
-    transition: .2s;
+    transition: 0.2s;
 }
 
 .download:active {
-    transform: scale(.97);
+    transform: scale(0.96);
+}
+
+.note {
+    color: #9299aa;
+    font-size: 12px;
+    margin-top: 15px;
 }
 
 footer {
-    margin-top: 28px;
-    color: #777d8d;
+    margin-top: 32px;
+    color: #777f91;
     font-size: 12px;
 }
 </style>
@@ -89,13 +113,14 @@ footer {
 <body>
 
 <div class="card">
+
     <div class="logo">iG</div>
 
     <h1>iGlassOS</h1>
 
-    <p>
+    <p class="description">
         Experience a beautiful glass-inspired Android interface.
-        Download the latest version below.
+        Download the latest release from UI TECH.
     </p>
 
     <div class="version">
@@ -103,13 +128,22 @@ footer {
     </div>
 
     <a class="download"
-       href="https://github.com/kjbuilder1/UI-tech/releases/download/v1.6.0/iGlassOS.v1.6.0.Patched.apk">
-       ↓ Download iGlassOS APK
+       href="https://github.com/kjbuilder1/UI-tech/releases/download/v1.6.0/iGlassOS.v1.6.0.Patched.apk"
+       target="_blank"
+       rel="noopener">
+       ↓ &nbsp; DOWNLOAD APK
     </a>
+
+    <p class="note">
+        Android APK · 45 MB
+    </p>
 
     <footer>
         © 2026 UI TECH
+        <br><br>
+        Made for Android
     </footer>
+
 </div>
 
 </body>
